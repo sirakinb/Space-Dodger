@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Dodger</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div id="topHud">
+        <div id="score">Score: 0</div>
+        <div id="power">
+          <span>Power</span>
+          <div id="powerBar">
+            <div id="powerFill"></div>
+          </div>
+        </div>
+      </div>
+      <button id="pauseButton" aria-label="Pause game">Pause</button>
+      <div id="status"></div>
+    </div>
+    <div id="instructions" class="overlay">
+      <div class="introCard">
+        <span class="introBadge">Command Deck</span>
+        <h1>Space Dodger</h1>
+        <p class="tagline">Slip between incoming asteroid clusters, harvest cosmic fuel, and keep your reactor humming.</p>
+        <div class="introGrid">
+          <div class="introPanel">
+            <h3>Flight Controls</h3>
+            <ul>
+              <li><kbd>←</kbd> / <kbd>→</kbd> Strafe between lanes</li>
+              <li><kbd>Space</kbd> Fire plasma lances</li>
+              <li><kbd>P</kbd> or <kbd>Esc</kbd> Toggle pause</li>
+            </ul>
+          </div>
+          <div class="introPanel">
+            <h3>Mission Brief</h3>
+            <ul>
+              <li>Crush asteroids to earn points</li>
+              <li>Dodge or blast debris to protect power</li>
+              <li>Collect drifting fuel pods to recharge</li>
+            </ul>
+          </div>
+        </div>
+        <button id="startButton">Launch</button>
+      </div>
+    </div>
+
+    <div id="gameOver" class="overlay hidden">
+      <h2>Critical Failure</h2>
+      <p id="finalScore">Score: 0</p>
+      <button id="restartButton">Reboot Systems</button>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
